@@ -1,5 +1,16 @@
 # Change Log
 
+## [v1.18.4](https://github.com/mongodb-js/vscode/releases/tag/v1.18.4) - 2026-12-07
+
+Edit the release notes before publishing.
+
+## What's Changed
+* fix(connection): show server-provided notification text as plain text - VSCODE-883 by @dudaschar in https://github.com/mongodb-js/vscode/pull/1394
+
+
+**Full Changelog**: https://github.com/mongodb-js/vscode/compare/v1.18.3...v1.18.4
+
+
 ## [v1.18.3](https://github.com/mongodb-js/vscode/releases/tag/v1.18.3) - 2026-11-12
 
 ## What's Changed
@@ -395,14 +406,5 @@ Edit the release notes before publishing.
 * @nirinchev made their first contribution in https://github.com/mongodb-js/vscode/pull/813
 
 **Full Changelog**: https://github.com/mongodb-js/vscode/compare/v1.8.1...v1.9.0
-
-
-## [v1.8.1](https://github.com/mongodb-js/vscode/releases/tag/v1.8.1) - 2024-09-02
-
-## What's Changed
-* fix: cannot find module electron VSCODE-598 by @alenakhineika in https://github.com/mongodb-js/vscode/pull/799
-
-
-**Full Changelog**: https://github.com/mongodb-js/vscode/compare/v1.8.0...v1.8.1
 
 
