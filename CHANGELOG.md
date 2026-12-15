@@ -1,5 +1,15 @@
 # Change Log
 
+## [v1.18.5](https://github.com/mongodb-js/vscode/releases/tag/v1.18.5) - 2026-12-15
+
+## What's Changed
+
+* fix: connection tree item ids change on every refresh VSCODE-911 by @alenakhineika in https://github.com/mongodb-js/vscode/pull/1401
+* fix: wait for the webview instead of a fixed delay VSCODE-913 by @alenakhineika in https://github.com/mongodb-js/vscode/pull/1405
+
+**Full Changelog**: https://github.com/mongodb-js/vscode/compare/v1.18.4...v1.18.5
+
+
 ## [v1.18.4](https://github.com/mongodb-js/vscode/releases/tag/v1.18.4) - 2026-12-07
 
 Edit the release notes before publishing.
@@ -395,16 +405,5 @@ Edit the release notes before publishing.
 
 
 **Full Changelog**: https://github.com/mongodb-js/vscode/compare/v1.9.0...v1.9.1
-
-
-## [v1.9.0](https://github.com/mongodb-js/vscode/releases/tag/v1.9.0) - 2024-09-30
-
-## What's Changed
-* feat(chat): add VSCode Copilot chat participant VSCODE-528 in https://github.com/mongodb-js/vscode/pull/839
-
-## New Contributors
-* @nirinchev made their first contribution in https://github.com/mongodb-js/vscode/pull/813
-
-**Full Changelog**: https://github.com/mongodb-js/vscode/compare/v1.8.1...v1.9.0
 
 
